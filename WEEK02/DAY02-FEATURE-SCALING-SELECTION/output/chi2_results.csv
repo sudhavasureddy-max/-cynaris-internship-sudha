@@ -1,0 +1,11 @@
+Feature,Score,Selected
+Study_Method_Online,4.0,True
+Gender_Male,4.0,True
+Study_Method_Offline,3.0,True
+Gender_Female,3.0,True
+Parental_Education_School,2.5,True
+Parental_Education_Graduate,1.6666666666666665,False
+Attendance,1.515429338103757,False
+Previous_Score,1.4573170731707317,False
+Study_Hours,1.304945054945055,False
+Parental_Education_Postgraduate,0.5,False

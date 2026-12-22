@@ -1,0 +1,11 @@
+Feature,Score_f_classif,Selected_f_classif,Score_chi2,Selected_chi2
+Gender_Male,inf,True,4.0,True
+Gender_Female,inf,True,3.0,True
+Study_Method_Offline,inf,True,3.0,True
+Study_Method_Online,inf,True,4.0,True
+Attendance,47.22648083623683,True,1.515429338103757,False
+Previous_Score,31.038961038961055,False,1.4573170731707317,False
+Study_Hours,12.337662337662334,False,1.304945054945055,False
+Parental_Education_School,1.4285714285714286,False,2.5,True
+Parental_Education_Graduate,1.4285714285714284,False,1.6666666666666665,False
+Parental_Education_Postgraduate,0.2857142857142856,False,0.5,False
