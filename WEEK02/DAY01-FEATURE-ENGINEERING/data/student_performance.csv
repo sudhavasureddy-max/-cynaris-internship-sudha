@@ -1,0 +1,11 @@
+Gender,Study_Method,Parental_Education,Study_Hours,Attendance,Previous_Score,Final_Score
+Male,Online,Graduate,2,70,55,58
+Female,Offline,Postgraduate,5,90,80,82
+Male,Online,School,3,75,60,62
+Female,Offline,Graduate,6,95,85,88
+Male,Online,School,1,60,45,48
+Female,Offline,Postgraduate,7,98,90,94
+Male,Online,Graduate,4,85,75,78
+Female,Offline,School,5,88,78,80
+Male,Online,Postgraduate,2,65,50,52
+Female,Offline,Graduate,8,99,95,97

@@ -1,0 +1,11 @@
+Feature,Score,Selected
+Gender_Male,inf,True
+Gender_Female,inf,True
+Study_Method_Offline,inf,True
+Study_Method_Online,inf,True
+Attendance,47.22648083623683,True
+Previous_Score,31.038961038961055,False
+Study_Hours,12.337662337662334,False
+Parental_Education_School,1.4285714285714286,False
+Parental_Education_Graduate,1.4285714285714284,False
+Parental_Education_Postgraduate,0.2857142857142856,False

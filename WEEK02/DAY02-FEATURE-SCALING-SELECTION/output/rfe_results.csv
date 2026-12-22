@@ -1,0 +1,11 @@
+Feature,Ranking,Selected
+Study_Hours,1,True
+Attendance,1,True
+Previous_Score,1,True
+Gender_Female,1,True
+Study_Method_Offline,1,True
+Parental_Education_Graduate,2,False
+Study_Method_Online,3,False
+Gender_Male,4,False
+Parental_Education_Postgraduate,5,False
+Parental_Education_School,6,False
