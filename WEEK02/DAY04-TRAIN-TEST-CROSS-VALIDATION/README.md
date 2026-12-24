@@ -32,6 +32,20 @@ To understand how to split a dataset into training and testing sets and evaluate
 | Test R2 Score | 0.45 |
 | Average CV R2 Score | 0.45 |
 
+## Cross-Validation Results
+
+The model was evaluated using 5-Fold Cross-Validation.
+
+| Fold | R2 Score |
+|---|---:|
+| Fold 1 | 0.5476 |
+| Fold 2 | 0.3612 |
+| Fold 3 | 0.5048 |
+| Fold 4 | 0.6177 |
+| Fold 5 | 0.2149 |
+
+Average Cross-Validation R2 Score: 0.45
+
 ## How to Run
 
 Run the following command from the project root folder:
