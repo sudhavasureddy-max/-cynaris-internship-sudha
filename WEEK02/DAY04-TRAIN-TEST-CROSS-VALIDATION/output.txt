@@ -1,0 +1,29 @@
+==================================================
+DATASET INFORMATION
+==================================================
+Dataset Shape: (442, 10)
+Target Shape: (442,)
+
+TRAIN TEST SPLIT
+Training Records: 353
+Testing Records: 89
+
+MODEL EVALUATION
+MSE: 2900.19
+RMSE: 53.85
+Test R2 Score: 0.45
+
+5-FOLD CROSS-VALIDATION
+Fold 1 R2 Score: 0.5476
+Fold 2 R2 Score: 0.3612
+Fold 3 R2 Score: 0.5048
+Fold 4 R2 Score: 0.6177
+Fold 5 R2 Score: 0.2149
+Average CV R2 Score: 0.45
+CV Standard Deviation: 0.144
+
+MODEL PERFORMANCE COMPARISON
+Test R2 Score: 0.453
+CV Mean R2 Score: 0.449
+
+Program executed successfully!
