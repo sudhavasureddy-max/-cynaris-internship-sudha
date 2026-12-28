@@ -6,7 +6,7 @@ Train and evaluate Linear Regression, Ridge Regression, and Lasso Regression usi
 ## Dataset
 Used the built-in Diabetes dataset from Scikit-Learn.
 
-- Source: Scikit-Learn `load_diabetes()` dataset.
+- Source: Scikit-Learn `load_diabetes()` dataset
 - Total samples: 442
 - Total features: 10
 - Training data: 80%
@@ -15,8 +15,8 @@ Used the built-in Diabetes dataset from Scikit-Learn.
 
 ## Models Implemented
 1. Linear Regression
-2. Ridge Regression
-3. Lasso Regression
+2. Ridge Regression (`alpha=1.0`)
+3. Lasso Regression (`alpha=0.1`)
 
 ## Model Evaluation
 
@@ -28,6 +28,8 @@ Used the built-in Diabetes dataset from Scikit-Learn.
 
 ## Best Model
 Lasso achieved the best test-set results among the three models, with the lowest RMSE (52.8980) and highest R² (0.4719).
+
+The R² score indicates the proportion of variation explained by the model on the test data. It does not represent prediction accuracy.
 
 ## Generated Outputs
 - `output/model_comparison.csv`
@@ -45,17 +47,34 @@ Lasso achieved the best test-set results among the three models, with the lowest
 
 ## Installation
 
-Install the required libraries:
+Install the required libraries using the provided requirements file:
 
 ```powershell
-python -m pip install numpy pandas matplotlib scikit-learn
+python -m pip install -r WEEK03/DAY01-LINEAR-REGRESSION/requirements.txt
 ```
 
 ## How to Run
+
+Run the script from the repository root:
 
 ```powershell
 python WEEK03/DAY01-LINEAR-REGRESSION/linear_regression.py
 ```
 
+## Generate Execution Evidence
+
+To save the terminal output into a text file, run:
+
+```powershell
+python WEEK03/DAY01-LINEAR-REGRESSION/linear_regression.py > WEEK03/DAY01-LINEAR-REGRESSION/output/execution_output.txt
+```
+
+## View Generated Plots
+
+Open the following image files from the `output` folder in VS Code:
+
+- `predicted_vs_actual.png`
+- `residuals.png`
+
 ## Conclusion
-Trained and compared three regression models. Evaluated their performance using MSE, RMSE, MAE, and R². Generated coefficient data, a model comparison table, and evaluation plots.
+Trained and compared three regression models using Scikit-Learn. Evaluated their performance using MSE, RMSE, MAE, and R². Generated model coefficients, a comparison table, execution evidence, and evaluation plots.
