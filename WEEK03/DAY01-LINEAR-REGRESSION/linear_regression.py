@@ -1,3 +1,4 @@
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -65,33 +66,51 @@ coefficients = pd.DataFrame({
     "Coefficient": linear_model.coef_
 })
 
-coefficients.to_csv(output_dir / "linear_regression_coefficients.csv", index=False)
+coefficients.to_csv(
+    output_dir / "linear_regression_coefficients.csv",
+    index=False
+)
 
 print("\nLinear Regression Intercept:", linear_model.intercept_)
 print("\nLinear Regression Coefficients:")
 print(coefficients.to_string(index=False))
 
 plt.figure(figsize=(8, 6))
-plt.scatter(y_test, predictions["Linear Regression"])
+plt.scatter(
+    y_test,
+    predictions["Linear Regression"],
+    label="Predictions"
+)
 plt.plot(
     [y_test.min(), y_test.max()],
     [y_test.min(), y_test.max()],
-    linestyle="--"
+    linestyle="--",
+    label="Perfect Prediction"
 )
 plt.xlabel("Actual Values")
 plt.ylabel("Predicted Values")
 plt.title("Linear Regression: Actual vs Predicted")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
 plt.savefig(output_dir / "predicted_vs_actual.png")
 plt.close()
 
 residuals = y_test - predictions["Linear Regression"]
 
 plt.figure(figsize=(8, 6))
-plt.scatter(predictions["Linear Regression"], residuals)
-plt.axhline(y=0, linestyle="--")
+plt.scatter(
+    predictions["Linear Regression"],
+    residuals,
+    label="Residuals"
+)
+plt.axhline(y=0, linestyle="--", label="Zero Error")
 plt.xlabel("Predicted Values")
 plt.ylabel("Residuals")
 plt.title("Linear Regression: Residual Plot")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
 plt.savefig(output_dir / "residuals.png")
 plt.close()
 

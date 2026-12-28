@@ -6,6 +6,8 @@ Train and evaluate Linear Regression, Ridge Regression, and Lasso Regression usi
 ## Dataset
 Used the built-in Diabetes dataset from Scikit-Learn.
 
+- Source: Scikit-Learn `load_diabetes()` dataset.
+- Total samples: 442
 - Total features: 10
 - Training data: 80%
 - Testing data: 20%
@@ -32,6 +34,7 @@ Lasso achieved the best test-set results among the three models, with the lowest
 - `output/linear_regression_coefficients.csv`
 - `output/predicted_vs_actual.png`
 - `output/residuals.png`
+- `output/execution_output.txt`
 
 ## Technologies Used
 - Python
@@ -39,6 +42,14 @@ Lasso achieved the best test-set results among the three models, with the lowest
 - Pandas
 - Matplotlib
 - Scikit-Learn
+
+## Installation
+
+Install the required libraries:
+
+```powershell
+python -m pip install numpy pandas matplotlib scikit-learn
+```
 
 ## How to Run
 
