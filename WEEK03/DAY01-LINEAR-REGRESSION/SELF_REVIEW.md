@@ -14,6 +14,9 @@
 - [x] Compared all three models in a results table.
 - [x] Saved output files.
 - [x] Created project README.
+- [x] Added requirements.txt.
+- [x] Completed CIA mentor code review.
+- [x] Committed and pushed changes to GitHub.
 
 ## Learning Outcomes
 
@@ -28,4 +31,4 @@ The model can be improved by testing different regularization strengths and usin
 
 ## Final Status
 
-All practical coding tasks completed successfully. Mentor review and Git submission are pending.
+All practical coding tasks completed successfully. CIA mentor review completed. All W3D1 changes pushed to the GitHub branch. Pull request review status is pending.
