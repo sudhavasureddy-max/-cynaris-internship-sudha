@@ -1,29 +1,37 @@
+
 # W3D2 Self Review: Logistic Regression & Classification
 
-## Completed Tasks
+## Implementation Checklist
 
-- [x] Created Logistic Regression classification model.
-- [x] Used the Scikit-Learn Breast Cancer dataset.
+- [x] Loaded Breast Cancer Wisconsin dataset.
 - [x] Split data into 80% training and 20% testing.
-- [x] Applied StandardScaler for feature scaling.
-- [x] Trained Logistic Regression model.
-- [x] Evaluated model using accuracy, confusion matrix and classification report.
-- [x] Generated confusion matrix visualization.
-- [x] Saved execution output evidence.
-- [x] Created README and requirements files.
+- [x] Applied StandardScaler.
+- [x] Implemented Logistic Regression using Scikit-Learn Pipeline.
+- [x] Evaluated model accuracy.
+- [x] Generated confusion matrix.
+- [x] Generated classification report.
+- [x] Added ROC-AUC evaluation.
+- [x] Implemented 5-fold cross-validation.
+- [x] Generated ROC curve.
+- [x] Saved trained model using Joblib.
+- [x] Saved metrics and execution evidence.
+- [x] Updated README documentation.
 
-## Model Result
+## Model Results
 
-- Accuracy: 98.25%
-- Training samples: 455
-- Testing samples: 114
+- Test Accuracy: 98.25%
+- 5-Fold CV Accuracy: 98.02%
+- ROC-AUC: 0.9954
 
-## Challenges
+## Learning Outcomes
 
-Understood the importance of feature scaling and evaluating a classification model using classification metrics.
+Learned Logistic Regression, sigmoid function, decision boundaries, binary classification, ROC-AUC and cross-validation.
 
-## Final Status
+## Review Status
 
-Implementation and local testing completed successfully.
-
-Git commit, push and PR review: Pending.
+- Implementation: Completed
+- Execution: Successful
+- Documentation: Completed
+- CIA Mentor Review: Completed
+- Git commit and push: Pending
+- Pull Request review: Pending
