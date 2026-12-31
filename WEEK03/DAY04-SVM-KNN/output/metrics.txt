@@ -1,0 +1,12 @@
+SVM AND KNN MODEL EVALUATION
+============================
+
+Model  CV Accuracy  Test Accuracy  Balanced Accuracy  ROC AUC
+  SVM     0.975824       0.982456           0.981151 0.993717
+  KNN     0.971429       0.964912           0.957341 0.971396
+
+Best SVM Parameters:
+{'model__C': 0.1, 'model__gamma': 'scale', 'model__kernel': 'linear'}
+
+Best KNN Parameters:
+{'model__metric': 'manhattan', 'model__n_neighbors': 3, 'model__weights': 'uniform'}
