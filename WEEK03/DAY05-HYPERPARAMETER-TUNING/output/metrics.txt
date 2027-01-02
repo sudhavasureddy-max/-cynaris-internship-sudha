@@ -1,0 +1,45 @@
+HYPERPARAMETER TUNING RESULTS
+============================
+Dataset samples: 569
+Features: 30
+Training samples: 455
+Testing samples: 114
+
+SVM best CV accuracy: 0.9758
+SVM best parameters: {'classifier__C': 0.1, 'classifier__gamma': 'scale', 'classifier__kernel': 'linear'}
+
+KNN best CV accuracy: 0.9714
+KNN best parameters: {'classifier__weights': 'distance', 'classifier__n_neighbors': 3, 'classifier__metric': 'manhattan'}
+
+SVM
+Test accuracy: 0.9825
+ROC-AUC: 0.9937
+Confusion matrix:
+[[41  1]
+ [ 1 71]]
+Classification report:
+              precision    recall  f1-score   support
+
+   malignant       0.98      0.98      0.98        42
+      benign       0.99      0.99      0.99        72
+
+    accuracy                           0.98       114
+   macro avg       0.98      0.98      0.98       114
+weighted avg       0.98      0.98      0.98       114
+
+
+KNN
+Test accuracy: 0.9649
+ROC-AUC: 0.9716
+Confusion matrix:
+[[39  3]
+ [ 1 71]]
+Classification report:
+              precision    recall  f1-score   support
+
+   malignant       0.97      0.93      0.95        42
+      benign       0.96      0.99      0.97        72
+
+    accuracy                           0.96       114
+   macro avg       0.97      0.96      0.96       114
+weighted avg       0.97      0.96      0.96       114
