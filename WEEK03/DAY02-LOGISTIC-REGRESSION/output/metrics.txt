@@ -1,0 +1,4 @@
+Accuracy: 0.9825
+5-Fold CV Accuracy: 0.9802
+CV Standard Deviation: 0.0128
+ROC-AUC Score: 0.9954

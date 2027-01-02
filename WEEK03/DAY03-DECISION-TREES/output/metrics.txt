@@ -1,0 +1,50 @@
+DECISION TREES AND RANDOM FORESTS
+=================================
+Dataset samples: 569
+Features: 30
+Training samples: 455
+Testing samples: 114
+
+Decision Tree CV accuracy: 0.9385
+Decision Tree parameters: {'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 4, 'min_samples_split': 2}
+Random Forest CV accuracy: 0.9648
+Random Forest parameters: {'class_weight': None, 'max_depth': 10, 'max_features': 'log2', 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}
+
+Decision Tree
+Training accuracy: 0.9758
+Test accuracy: 0.9035
+Balanced accuracy: 0.9038
+ROC-AUC: 0.9358
+Train-test gap: 0.0723
+Confusion matrix:
+[[38  4]
+ [ 7 65]]
+Classification report:
+              precision    recall  f1-score   support
+
+   malignant       0.84      0.90      0.87        42
+      benign       0.94      0.90      0.92        72
+
+    accuracy                           0.90       114
+   macro avg       0.89      0.90      0.90       114
+weighted avg       0.91      0.90      0.90       114
+
+
+Random Forest
+Training accuracy: 1.0000
+Test accuracy: 0.9561
+Balanced accuracy: 0.9504
+ROC-AUC: 0.9924
+Train-test gap: 0.0439
+Confusion matrix:
+[[39  3]
+ [ 2 70]]
+Classification report:
+              precision    recall  f1-score   support
+
+   malignant       0.95      0.93      0.94        42
+      benign       0.96      0.97      0.97        72
+
+    accuracy                           0.96       114
+   macro avg       0.96      0.95      0.95       114
+weighted avg       0.96      0.96      0.96       114
